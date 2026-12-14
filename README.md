@@ -2,11 +2,9 @@
 
 ### Hi, I’m Vinod 👋
 
-I solve problems in **Java**, explore data with **Python**, and build small things for the web.
+Exploring AI, ML & Data Analytics.
 
-- 🎓 Completed **Alpha (DSA with Java)** from Apna College
 - 🌱 Currently learning Machine Learning and Deep Learning
-- 🌐 Also picking up networking with Cisco Packet Tracer
 
 ### Toolbox
 
@@ -16,14 +14,6 @@ I solve problems in **Java**, explore data with **Python**, and build small thin
 
 **Web & Tools** &nbsp; ![HTML](https://img.shields.io/badge/HTML-1C1816?style=flat-square&logo=html5&logoColor=E8A04B) ![CSS](https://img.shields.io/badge/CSS-1C1816?style=flat-square&logo=css&logoColor=E8A04B) ![Bootstrap](https://img.shields.io/badge/Bootstrap-1C1816?style=flat-square&logo=bootstrap&logoColor=E8A04B) ![Git](https://img.shields.io/badge/Git-1C1816?style=flat-square&logo=git&logoColor=E8A04B) ![GitHub](https://img.shields.io/badge/GitHub-1C1816?style=flat-square&logo=github&logoColor=E8A04B)
 
-### Things I’ve built
-
-| Project | What it does | Built with |
-|---|---|---|
-| **SmartCart** | Groups customers into segments using clustering and PCA | Python, scikit-learn |
-| **CreditWise** | Predicts loan approval (Logistic Regression, KNN, Naive Bayes) | Python, scikit-learn |
-| **Spotify Clone** | A front-end practice build of the Spotify page | HTML, CSS |
-| **DSA in Java** | Arrays, recursion, backtracking, linked lists and more | Java |
 
 ### GitHub
 
