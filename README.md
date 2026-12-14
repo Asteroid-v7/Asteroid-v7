@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Vinod M" width="100%"></p>
+<p align="center"><img src="banner.jpg" alt="Vinod M" width="100%"></p>
 
 ### Hi, I’m Vinod 👋
 
